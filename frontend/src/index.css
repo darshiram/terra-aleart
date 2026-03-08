@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f37a20;
+  --color-background-light: #f5f0eb;
+  --color-background-dark: #1e1815;
+  --color-hazard-low: #eab308;
+  --color-hazard-med: #f97316;
+  --color-hazard-high: #ef4444;
+  --color-hazard-critical: #b91c1c;
+  --font-display: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+@layer utilities {
+  .map-gradient-overlay {
+    background: linear-gradient(to bottom, transparent 0%, rgba(30, 24, 21, 0.9) 100%);
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+.glow-pulse {
+  animation: pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 10px currentColor;
+  }
+
+  50% {
+    opacity: .5;
+    box-shadow: 0 0 20px currentColor;
+  }
+}
+
+.topo-bg {
+    background-image: linear-gradient(rgba(26, 22, 20, 0.9), rgba(26, 22, 20, 0.9)), url("/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
